@@ -827,22 +827,22 @@
       },
       {
         "name": "govulncheck",
-        "url": "https://packages.wolfi.dev/os/x86_64/govulncheck-1.10.0-r0.apk",
-        "version": "1.10.0-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/govulncheck-1.10.0-r1.apk",
+        "version": "1.10.0-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15803",
-          "checksum": "sha1-nUFidnM9U7eAa+uG4vNiFDydxyA="
+          "range": "bytes=0-18635",
+          "checksum": "sha1-Ezvhjdy2GHhynFBcvy0K7qdgx/4="
         },
         "data": {
-          "range": "bytes=15804-4968111",
-          "checksum": "sha256-2Ku/amr8QYp405CpOHKGs4S9GgvPrSlF2jyo00MRaYA="
+          "range": "bytes=18636-4970743",
+          "checksum": "sha256-gAGLZA5mI2R3TVu7tmmB4CjRR6jXmRo3/jjA3TW7EWs="
         },
-        "checksum": "Q1nUFidnM9U7eAa+uG4vNiFDydxyA="
+        "checksum": "Q1Ezvhjdy2GHhynFBcvy0K7qdgx/4="
       },
       {
         "name": "nushell",
@@ -1777,22 +1777,22 @@
       },
       {
         "name": "govulncheck",
-        "url": "https://packages.wolfi.dev/os/aarch64/govulncheck-1.10.0-r0.apk",
-        "version": "1.10.0-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/govulncheck-1.10.0-r1.apk",
+        "version": "1.10.0-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15838",
-          "checksum": "sha1-YNPrR/jJbj9uecbXXXWViRQpUKY="
+          "range": "bytes=0-18663",
+          "checksum": "sha1-zcxa5NfH8++ZSArwsdAmRKESaxQ="
         },
         "data": {
-          "range": "bytes=15839-4472413",
-          "checksum": "sha256-LYRTw/GiAT0ve/yPk/px3XrEgiulSCzG1NanLr5H10M="
+          "range": "bytes=18664-4475008",
+          "checksum": "sha256-qIrtdWxPr12Hir4r4Jt7vthSP7BCMLj6hk4ARnCsygA="
         },
-        "checksum": "Q1YNPrR/jJbj9uecbXXXWViRQpUKY="
+        "checksum": "Q1zcxa5NfH8++ZSArwsdAmRKESaxQ="
       },
       {
         "name": "nushell",
