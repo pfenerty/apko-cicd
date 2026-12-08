@@ -2,7 +2,7 @@
   "version": "v1",
   "config": {
     "name": "/workspace/workspace/tools/apko/apko.yaml",
-    "checksum": "sha256-kmkAu4+YGCx/yT5wx7YH/DZrXNTqU7wZ6bGC88/hgLI="
+    "checksum": "sha256-Subh7hEuN1SlHMsiVyG6pdAgwHJ6B4VyRW/IgXkn99M="
   },
   "contents": {
     "keyring": [
@@ -67,22 +67,22 @@
       },
       {
         "name": "apko",
-        "url": "https://packages.wolfi.dev/os/x86_64/apko-1.5.7-r0.apk",
-        "version": "1.5.7-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/apko-1.5.8-r0.apk",
+        "version": "1.5.8-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-19069",
-          "checksum": "sha1-eD/vC8lyhiH/lCvUKl93x2l2p/I="
+          "range": "bytes=0-19275",
+          "checksum": "sha1-yz4chIC9UUUYPSKqwLRhK7ZB8zw="
         },
         "data": {
-          "range": "bytes=19070-12792087",
-          "checksum": "sha256-wKiiqOhkTOi8VwEvFXySFL8RZxPJ/eegun2AKIafbP4="
+          "range": "bytes=19276-12789972",
+          "checksum": "sha256-hu/YV1AgrABoKP19m4MPhZtus8t5SkVLh9itYG9A/cU="
         },
-        "checksum": "Q1eD/vC8lyhiH/lCvUKl93x2l2p/I="
+        "checksum": "Q1yz4chIC9UUUYPSKqwLRhK7ZB8zw="
       },
       {
         "name": "ld-linux-2.44",
@@ -523,22 +523,22 @@
       },
       {
         "name": "sqlite-libs",
-        "url": "https://packages.wolfi.dev/os/x86_64/sqlite-libs-3.54.1-r1.apk",
-        "version": "3.54.1-r1",
+        "url": "https://packages.wolfi.dev/os/x86_64/sqlite-libs-3.55.0-r0.apk",
+        "version": "3.55.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-7097",
-          "checksum": "sha1-ZXhs/q6hCO4kvF/4EYuXG7sF/1k="
+          "range": "bytes=0-8202",
+          "checksum": "sha1-+6G6OV3yVffVgMzfnQzNXGZcpKU="
         },
         "data": {
-          "range": "bytes=7098-990554",
-          "checksum": "sha256-QuoXaxRuwjQ6QTnZDhneItAxU2+cFwpDS6jZQt9A1Fs="
+          "range": "bytes=8203-1012994",
+          "checksum": "sha256-s92lka1kJ3CY0sW/GbxaRKcyBhHNm+wYqsCH2aAGetU="
         },
-        "checksum": "Q1ZXhs/q6hCO4kvF/4EYuXG7sF/1k="
+        "checksum": "Q1+6G6OV3yVffVgMzfnQzNXGZcpKU="
       },
       {
         "name": "libxcrypt",
@@ -998,22 +998,22 @@
       },
       {
         "name": "apko",
-        "url": "https://packages.wolfi.dev/os/aarch64/apko-1.5.7-r0.apk",
-        "version": "1.5.7-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/apko-1.5.8-r0.apk",
+        "version": "1.5.8-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-19101",
-          "checksum": "sha1-g/Bjotbp2cFTFLg9GCDZUCrt4fA="
+          "range": "bytes=0-19312",
+          "checksum": "sha1-/U8LgP6h/fqDu/yuHzT2hdpwyfY="
         },
         "data": {
-          "range": "bytes=19102-11538853",
-          "checksum": "sha256-Am6cKTvzLKkrVprK8+7aN4hPW9QIjZkhW14CnsgmI0M="
+          "range": "bytes=19313-11554462",
+          "checksum": "sha256-sjHC2TeYbrJZbLlLedCDMCr1pNhDOn+UmoqUuSPlDgw="
         },
-        "checksum": "Q1g/Bjotbp2cFTFLg9GCDZUCrt4fA="
+        "checksum": "Q1/U8LgP6h/fqDu/yuHzT2hdpwyfY="
       },
       {
         "name": "libgcc",
@@ -1454,22 +1454,22 @@
       },
       {
         "name": "sqlite-libs",
-        "url": "https://packages.wolfi.dev/os/aarch64/sqlite-libs-3.54.1-r1.apk",
-        "version": "3.54.1-r1",
+        "url": "https://packages.wolfi.dev/os/aarch64/sqlite-libs-3.55.0-r0.apk",
+        "version": "3.55.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-7143",
-          "checksum": "sha1-m7HknZXDi6f4Py9vcKMUcddElB4="
+          "range": "bytes=0-8243",
+          "checksum": "sha1-VFBGO2sRpPE20nUw0x1agBW2l7I="
         },
         "data": {
-          "range": "bytes=7144-945668",
-          "checksum": "sha256-dVMrrgQ1MXQzKTqx/IJpGiOYpvUwPvod3w0UrMYDNhs="
+          "range": "bytes=8244-969311",
+          "checksum": "sha256-IkZOXZdbYYZdrVjXxZcK222hY4XPzI7yqKRHy0G2Qzs="
         },
-        "checksum": "Q1m7HknZXDi6f4Py9vcKMUcddElB4="
+        "checksum": "Q1VFBGO2sRpPE20nUw0x1agBW2l7I="
       },
       {
         "name": "libxcrypt",
