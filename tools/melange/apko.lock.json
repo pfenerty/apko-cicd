@@ -903,22 +903,22 @@
       },
       {
         "name": "melange",
-        "url": "https://packages.wolfi.dev/os/x86_64/melange-0.66.2-r0.apk",
-        "version": "0.66.2-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/melange-0.66.2-r1.apk",
+        "version": "0.66.2-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15049",
-          "checksum": "sha1-I9QNFrImO+oN7iYH1aZeC7TS5LA="
+          "range": "bytes=0-15047",
+          "checksum": "sha1-yZGJC3dRwyDiUH9QKvJY973gU64="
         },
         "data": {
-          "range": "bytes=15050-15484094",
-          "checksum": "sha256-8RvUltbCVKvN2K5ew9kK5iOY+w4vR9Z1FyBga4R8wb4="
+          "range": "bytes=15048-15521137",
+          "checksum": "sha256-/m9YJVt9YFaDQSOkHSUuZ3VyR2VfT09O9kQLtEjqc68="
         },
-        "checksum": "Q1I9QNFrImO+oN7iYH1aZeC7TS5LA="
+        "checksum": "Q1yZGJC3dRwyDiUH9QKvJY973gU64="
       },
       {
         "name": "nushell",
@@ -1929,22 +1929,22 @@
       },
       {
         "name": "melange",
-        "url": "https://packages.wolfi.dev/os/aarch64/melange-0.66.2-r0.apk",
-        "version": "0.66.2-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/melange-0.66.2-r1.apk",
+        "version": "0.66.2-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15081",
-          "checksum": "sha1-eYiE7MA8bGhSsDvxXv0mU3ifNCA="
+          "range": "bytes=0-15079",
+          "checksum": "sha1-JoNoa4IF4EPS+FFw55eqB6F+zlU="
         },
         "data": {
-          "range": "bytes=15082-14062376",
-          "checksum": "sha256-ESLqeTQJze/x5I8kHd3jnpP7JwGQdfAofH1qnFjduJA="
+          "range": "bytes=15080-14089249",
+          "checksum": "sha256-WplJrwiSe9Y0aGJdBxAA4QJOuPtm6XgqjzZEmW9RkRY="
         },
-        "checksum": "Q1eYiE7MA8bGhSsDvxXv0mU3ifNCA="
+        "checksum": "Q1JoNoa4IF4EPS+FFw55eqB6F+zlU="
       },
       {
         "name": "nushell",

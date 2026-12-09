@@ -846,22 +846,22 @@
       },
       {
         "name": "syft",
-        "url": "https://packages.wolfi.dev/os/x86_64/syft-1.57.2-r0.apk",
-        "version": "1.57.2-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/syft-1.57.2-r1.apk",
+        "version": "1.57.2-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-13280",
-          "checksum": "sha1-dh4BYyYBk3+SEATvTQ82I+44Hs4="
+          "range": "bytes=0-16175",
+          "checksum": "sha1-3r66hQLIpxx57frqwI0RsagZWe0="
         },
         "data": {
-          "range": "bytes=13281-32446080",
-          "checksum": "sha256-yShm4lUfsEY/3bhgh4BmcE8v3JfATtpwTBogUVtGQ9c="
+          "range": "bytes=16176-32412932",
+          "checksum": "sha256-LEXr5ccNoAVcP3zZBDuLczimnYA+TvdzabdWoWT7jsM="
         },
-        "checksum": "Q1dh4BYyYBk3+SEATvTQ82I+44Hs4="
+        "checksum": "Q13r66hQLIpxx57frqwI0RsagZWe0="
       },
       {
         "name": "wolfi-keys",
@@ -1777,22 +1777,22 @@
       },
       {
         "name": "syft",
-        "url": "https://packages.wolfi.dev/os/aarch64/syft-1.57.2-r0.apk",
-        "version": "1.57.2-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/syft-1.57.2-r1.apk",
+        "version": "1.57.2-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-13308",
-          "checksum": "sha1-6Bx6vX7jK60ZqguMlWlBYFg48x4="
+          "range": "bytes=0-16201",
+          "checksum": "sha1-Er+f4fvhnubhhWfCgRu9dcRzlBw="
         },
         "data": {
-          "range": "bytes=13309-29474589",
-          "checksum": "sha256-aFO/Py36W9uqPNkjeT/N8/1wO7BcB4Awpu1In0DoBio="
+          "range": "bytes=16202-29522018",
+          "checksum": "sha256-GYZyXvqpffjGMB/fmO2nW78TS3ENK/D9xiD7Z1or/mA="
         },
-        "checksum": "Q16Bx6vX7jK60ZqguMlWlBYFg48x4="
+        "checksum": "Q1Er+f4fvhnubhhWfCgRu9dcRzlBw="
       },
       {
         "name": "wolfi-keys",

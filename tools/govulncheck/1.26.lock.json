@@ -808,22 +808,22 @@
       },
       {
         "name": "go-1.26",
-        "url": "https://packages.wolfi.dev/os/x86_64/go-1.26-1.26.11-r0.apk",
-        "version": "1.26.11-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/go-1.26-1.26.12-r0.apk",
+        "version": "1.26.12-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-14287",
-          "checksum": "sha1-KR4FKBz0Za6FdRAIqQL4fMAhqdQ="
+          "range": "bytes=0-17591",
+          "checksum": "sha1-EndeWGLqwaO/kwaa75jMZ0EfGDs="
         },
         "data": {
-          "range": "bytes=14288-57442499",
-          "checksum": "sha256-sBIEE/HS2QWnjkYoPh8QKEoGDoEwjXmc468tXpooz8c="
+          "range": "bytes=17592-57506487",
+          "checksum": "sha256-pBzC5nj1gIyHPQPjdrkadfUidr5yGPK5qinUWY+XVk8="
         },
-        "checksum": "Q1KR4FKBz0Za6FdRAIqQL4fMAhqdQ="
+        "checksum": "Q1EndeWGLqwaO/kwaa75jMZ0EfGDs="
       },
       {
         "name": "govulncheck",
@@ -1758,22 +1758,22 @@
       },
       {
         "name": "go-1.26",
-        "url": "https://packages.wolfi.dev/os/aarch64/go-1.26-1.26.11-r0.apk",
-        "version": "1.26.11-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/go-1.26-1.26.12-r0.apk",
+        "version": "1.26.12-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-14323",
-          "checksum": "sha1-Ll2ux6m0bhhjFyQQKJAo1TohB5c="
+          "range": "bytes=0-17624",
+          "checksum": "sha1-P6QiSMyhC0KrLAMXbZZOKqW1DZ8="
         },
         "data": {
-          "range": "bytes=14324-54131238",
-          "checksum": "sha256-6IPepmV5uSV1Bm7Q7go8uCdoCvOvNrzVW/Oiu3oeciY="
+          "range": "bytes=17625-54206836",
+          "checksum": "sha256-AU27juuYQs1rQ1EBg2DKpBogOMiC4vhpnMQDbFbi/EQ="
         },
-        "checksum": "Q1Ll2ux6m0bhhjFyQQKJAo1TohB5c="
+        "checksum": "Q1P6QiSMyhC0KrLAMXbZZOKqW1DZ8="
       },
       {
         "name": "govulncheck",

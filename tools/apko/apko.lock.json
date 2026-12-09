@@ -2,7 +2,7 @@
   "version": "v1",
   "config": {
     "name": "/workspace/workspace/tools/apko/apko.yaml",
-    "checksum": "sha256-Subh7hEuN1SlHMsiVyG6pdAgwHJ6B4VyRW/IgXkn99M="
+    "checksum": "sha256-mI2FUwU06LZr0Rht5nEwLU5aJlnuCbYlbp9G1Dv4Vto="
   },
   "contents": {
     "keyring": [
@@ -67,22 +67,22 @@
       },
       {
         "name": "apko",
-        "url": "https://packages.wolfi.dev/os/x86_64/apko-1.5.8-r0.apk",
-        "version": "1.5.8-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/apko-1.5.9-r0.apk",
+        "version": "1.5.9-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-19275",
-          "checksum": "sha1-yz4chIC9UUUYPSKqwLRhK7ZB8zw="
+          "range": "bytes=0-19277",
+          "checksum": "sha1-RQ265Ui+V0/iGsW9pH/5MZg4uiY="
         },
         "data": {
-          "range": "bytes=19276-12789972",
-          "checksum": "sha256-hu/YV1AgrABoKP19m4MPhZtus8t5SkVLh9itYG9A/cU="
+          "range": "bytes=19278-12790701",
+          "checksum": "sha256-M6+aFoEb/GgAoLVburSGNqW6x4hSF3DMNOGJThrLiOM="
         },
-        "checksum": "Q1yz4chIC9UUUYPSKqwLRhK7ZB8zw="
+        "checksum": "Q1RQ265Ui+V0/iGsW9pH/5MZg4uiY="
       },
       {
         "name": "ld-linux-2.44",
@@ -998,22 +998,22 @@
       },
       {
         "name": "apko",
-        "url": "https://packages.wolfi.dev/os/aarch64/apko-1.5.8-r0.apk",
-        "version": "1.5.8-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/apko-1.5.9-r0.apk",
+        "version": "1.5.9-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-19312",
-          "checksum": "sha1-/U8LgP6h/fqDu/yuHzT2hdpwyfY="
+          "range": "bytes=0-19313",
+          "checksum": "sha1-VIhzwiYZXQ+RtNaJeO0ec0jywh0="
         },
         "data": {
-          "range": "bytes=19313-11554462",
-          "checksum": "sha256-sjHC2TeYbrJZbLlLedCDMCr1pNhDOn+UmoqUuSPlDgw="
+          "range": "bytes=19314-11566598",
+          "checksum": "sha256-UNFvIAoqWHqO1zTtCZ07zZiASWN5FUR17fjtlE1hNtA="
         },
-        "checksum": "Q1/U8LgP6h/fqDu/yuHzT2hdpwyfY="
+        "checksum": "Q1VIhzwiYZXQ+RtNaJeO0ec0jywh0="
       },
       {
         "name": "libgcc",
