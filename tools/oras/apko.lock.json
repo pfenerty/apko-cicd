@@ -865,22 +865,22 @@
       },
       {
         "name": "oras",
-        "url": "https://packages.wolfi.dev/os/x86_64/oras-1.4.0-r0.apk",
-        "version": "1.4.0-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/oras-1.4.0-r1.apk",
+        "version": "1.4.0-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17276",
-          "checksum": "sha1-YP3Du/48a/XsakMPI6d89ACbJ0k="
+          "range": "bytes=0-20367",
+          "checksum": "sha1-kpB5nt++C77gc9K8Irdv5nMnlgY="
         },
         "data": {
-          "range": "bytes=17277-6837164",
-          "checksum": "sha256-CfwLVGWpB3WkvjZhUfi/o0HkFJw2Zih9I9lPWUioA5c="
+          "range": "bytes=20368-6843978",
+          "checksum": "sha256-2hxnAbwXK0kcjhpkyNh1SCK9KnbaryCJgJucf6GSzzw="
         },
-        "checksum": "Q1YP3Du/48a/XsakMPI6d89ACbJ0k="
+        "checksum": "Q1kpB5nt++C77gc9K8Irdv5nMnlgY="
       },
       {
         "name": "wolfi-keys",
@@ -1815,22 +1815,22 @@
       },
       {
         "name": "oras",
-        "url": "https://packages.wolfi.dev/os/aarch64/oras-1.4.0-r0.apk",
-        "version": "1.4.0-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/oras-1.4.0-r1.apk",
+        "version": "1.4.0-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17311",
-          "checksum": "sha1-VhhUIUgYVdL2c64vYA6QOfexpDE="
+          "range": "bytes=0-20396",
+          "checksum": "sha1-S4DBtal2BtgBD5yOt2TrPGUMlso="
         },
         "data": {
-          "range": "bytes=17312-6126786",
-          "checksum": "sha256-9ecM8VIZCSq8RqwoJCZStbnWS+vbEtxQKUbKtlD0CnQ="
+          "range": "bytes=20397-6143412",
+          "checksum": "sha256-uZ7oF4wqZAIgH4HzeDcHc/P6IduhzPcBIaTAV/mEGAw="
         },
-        "checksum": "Q1VhhUIUgYVdL2c64vYA6QOfexpDE="
+        "checksum": "Q1S4DBtal2BtgBD5yOt2TrPGUMlso="
       },
       {
         "name": "wolfi-keys",

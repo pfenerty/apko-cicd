@@ -808,22 +808,22 @@
       },
       {
         "name": "helm-4",
-        "url": "https://packages.wolfi.dev/os/x86_64/helm-4-4.3.3-r0.apk",
-        "version": "4.3.3-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/helm-4-4.3.3-r1.apk",
+        "version": "4.3.3-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15480",
-          "checksum": "sha1-w+fl33nn9XaQ8p5UMnQL1rynRj8="
+          "range": "bytes=0-16394",
+          "checksum": "sha1-/DXLlEIxRB585FO0umvQS2HaoLg="
         },
         "data": {
-          "range": "bytes=15481-22784534",
-          "checksum": "sha256-A5Iwc571QpoJ+n/TwF6QO8hGcJqykHV8MIYdZo3CK+g="
+          "range": "bytes=16395-22805599",
+          "checksum": "sha256-Wm3UdguvsHFfAVzCEwTD296XdTREvit3eb3a6NHrbvo="
         },
-        "checksum": "Q1w+fl33nn9XaQ8p5UMnQL1rynRj8="
+        "checksum": "Q1/DXLlEIxRB585FO0umvQS2HaoLg="
       },
       {
         "name": "kyverno-cli-1.18",
@@ -1758,22 +1758,22 @@
       },
       {
         "name": "helm-4",
-        "url": "https://packages.wolfi.dev/os/aarch64/helm-4-4.3.3-r0.apk",
-        "version": "4.3.3-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/helm-4-4.3.3-r1.apk",
+        "version": "4.3.3-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15508",
-          "checksum": "sha1-DV00GGclDzbXFnOXf8V2zGw2kq0="
+          "range": "bytes=0-16424",
+          "checksum": "sha1-R8/usD26yJtPkcJjmmALG/fzP6k="
         },
         "data": {
-          "range": "bytes=15509-20246863",
-          "checksum": "sha256-t4ErZNgDwjf7+YkDGLrrmgPCKwgoLLLeLT4YSp4Untw="
+          "range": "bytes=16425-20237768",
+          "checksum": "sha256-MopnNtFCF8KNwvo6KxVk8Rqo/9qJDCzN7OVsj0yX0LE="
         },
-        "checksum": "Q1DV00GGclDzbXFnOXf8V2zGw2kq0="
+        "checksum": "Q1R8/usD26yJtPkcJjmmALG/fzP6k="
       },
       {
         "name": "kyverno-cli-1.18",

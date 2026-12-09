@@ -808,22 +808,22 @@
       },
       {
         "name": "grype",
-        "url": "https://packages.wolfi.dev/os/x86_64/grype-0.122.1-r0.apk",
-        "version": "0.122.1-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/grype-0.122.1-r1.apk",
+        "version": "0.122.1-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-12491",
-          "checksum": "sha1-WHsbL7Cor6csKn+2ZmVQqbzyCuE="
+          "range": "bytes=0-15384",
+          "checksum": "sha1-QtPIUL0VWurXryD4Teyq1PQ7UaY="
         },
         "data": {
-          "range": "bytes=12492-33804371",
-          "checksum": "sha256-10FUYEV7n/A1ZNBhk0IUl4madaYgmzBcoo3u2qMVRhs="
+          "range": "bytes=15385-33784541",
+          "checksum": "sha256-+9U6lv2zmKnC7/jNwOUtpgJmLf2GB4Zwok709KBFkLk="
         },
-        "checksum": "Q1WHsbL7Cor6csKn+2ZmVQqbzyCuE="
+        "checksum": "Q1QtPIUL0VWurXryD4Teyq1PQ7UaY="
       },
       {
         "name": "nushell",
@@ -1739,22 +1739,22 @@
       },
       {
         "name": "grype",
-        "url": "https://packages.wolfi.dev/os/aarch64/grype-0.122.1-r0.apk",
-        "version": "0.122.1-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/grype-0.122.1-r1.apk",
+        "version": "0.122.1-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-12530",
-          "checksum": "sha1-fHDfoxfkJ8HVkyuTZewiKx3DfUE="
+          "range": "bytes=0-15417",
+          "checksum": "sha1-3nG3RccH+SgAHS9X/yBX1gyD/zI="
         },
         "data": {
-          "range": "bytes=12531-30766983",
-          "checksum": "sha256-iAV/TqLujLldA7zOSGoB4Gpoyz8VnkdoOdsER6H96Xc="
+          "range": "bytes=15418-30767852",
+          "checksum": "sha256-GDaca65VLMixP5GDaDt2FmkvhfZyHaXdErBI7nENC90="
         },
-        "checksum": "Q1fHDfoxfkJ8HVkyuTZewiKx3DfUE="
+        "checksum": "Q13nG3RccH+SgAHS9X/yBX1gyD/zI="
       },
       {
         "name": "nushell",
